@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#3F51B5</color>
+    <color name="dark_blue">#303F9F</color>
+    <color name="gray">#BDBDBD</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="orange">#FF9800</color>
+    <color name="dark_orange">#F57C00</color>
+    <color name="beige">#FFF3E0</color>
+    <color name="brown">#795548</color>
+
+    <!-- 🔥 Ajout du violet (purple) -->
+    <color name="purple">#9C27B0</color> <!-- Violet standard -->
+    <color name="purple_dark">#7B1FA2</color> <!-- Violet foncé -->
+    <color name="purple_light">#E1BEE7</color> <!-- Violet clair -->
+
+    <!-- 🔥 Nouvelle couleur ajoutée -->
+    <color name="teal_700">#00796B</color> <!-- Bleu-vert foncé -->
+</resources>
